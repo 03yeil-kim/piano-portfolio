@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmony & Rhythm | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-logo">Harmony.</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skill">Skill</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sections -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section">
+            <div class="home-content">
+                <h1 class="main-title">코드와 음악으로 세상을 조율하는 개발자, <span class="highlight">이름</span></h1>
+                <p class="sub-title">부드러운 리듬과 정교한 화음처럼, 완성도 높은 사용자 경험을 설계합니다.</p>
+                
+                <div class="piano-wrapper">
+                    <div class="piano-container" id="pianoContainer"></div>
+                    <div class="piano-controls">
+                        <button id="muteBtn" class="control-btn">🔇 Mute</button>
+                        <span id="status" class="status-text">건반이 로딩 중...</span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-visual">
+                        <div class="vinyl-record">
+                            <div class="vinyl-label"></div>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <p class="story">
+                            "모든 코드는 하나의 <strong>리듬</strong>이며, 시스템은 거대한 <strong>오케스트라</strong>와 같습니다."
+                        </p>
+                        <p>
+                            피아노의 88개 건반이 조화를 이루어 아름다운 곡을 만들어내듯, 저는 복잡한 로직을 정돈된 코드로 조율하여 완벽한 사용자 경험을 만들어내는 것에 열정을 느낍니다. 
+                        </p>
+                        <div class="musical-keywords">
+                            <div class="keyword"><span>Harmony</span> 조화로운 UI/UX</div>
+                            <div class="keyword"><span>Rhythm</span> 규칙적이고 효율적인 코드</div>
+                            <div class="keyword"><span>Dynamics</span> 생동감 넘치는 인터랙션</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skill Section -->
+        <section id="skill" class="section">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skill-mixer">
+                    <!-- Skill Cards will be rendered as audio mixer sliders or piano keys -->
+                    <div class="skill-grid" id="skillGrid">
+                        <!-- Example Skill Card -->
+                        <div class="skill-card" data-skill="HTML5">
+                            <div class="mixer-track">
+                                <div class="mixer-slider" style="bottom: 90%;"></div>
+                            </div>
+                            <span class="skill-name">HTML5</span>
+                        </div>
+                        <div class="skill-card" data-skill="CSS3">
+                            <div class="mixer-track">
+                                <div class="mixer-slider" style="bottom: 85%;"></div>
+                            </div>
+                            <span class="skill-name">CSS3</span>
+                        </div>
+                        <div class="skill-card" data-skill="JavaScript">
+                            <div class="mixer-track">
+                                <div class="mixer-slider" style="bottom: 95%;"></div>
+                            </div>
+                            <span class="skill-name">JavaScript</span>
+                        </div>
+                        <div class="skill-card" data-skill="React">
+                            <div class="mixer-track">
+                                <div class="mixer-slider" style="bottom: 80%;"></div>
+                            </div>
+                            <span class="skill-name">React</span>
+                        </div>
+                        <div class="skill-card" data-skill="Node.js">
+                            <div class="mixer-track">
+                                <div class="mixer-slider" style="bottom: 70%;"></div>
+                            </div>
+                            <span class="skill-name">Node.js</span>
+                        </div>
+                        <div class="skill-card" data-skill="TypeScript">
+                            <div class="mixer-track">
+                                <div class="mixer-slider" style="bottom: 75%;"></div>
+                            </div>
+                            <span class="skill-name">TypeScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Section -->
+        <section id="project" class="section">
+            <div class="container">
+                <h2 class="section-title">Projects</h2>
+                <div class="project-grid">
+                    <!-- Project Album 1 -->
+                    <div class="project-album">
+                        <div class="album-inner">
+                            <div class="album-front">
+                                <div class="album-cover" style="background: linear-gradient(45deg, #1a1a1a, #444);">
+                                    <span class="album-title">Project One</span>
+                                </div>
+                            </div>
+                            <div class="album-back">
+                                <h3>Project One</h3>
+                                <p>음악 스트리밍 서비스의 인터페이스를 재해석한 웹 애플리케이션입니다.</p>
+                                <div class="project-tech">React, Web Audio API</div>
+                                <div class="project-links">
+                                    <a href="#" target="_blank">GitHub</a>
+                                    <a href="#" target="_blank">Demo</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project Album 2 -->
+                    <div class="project-album">
+                        <div class="album-inner">
+                            <div class="album-front">
+                                <div class="album-cover" style="background: linear-gradient(45deg, #333, #666);">
+                                    <span class="album-title">Project Two</span>
+                                </div>
+                            </div>
+                            <div class="album-back">
+                                <h3>Project Two</h3>
+                                <p>데이터 시각화를 악보 형태로 표현한 대시보드 프로젝트입니다.</p>
+                                <div class="project-tech">D3.js, Vanilla JS</div>
+                                <div class="project-links">
+                                    <a href="#" target="_blank">GitHub</a>
+                                    <a href="#" target="_blank">Demo</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project Album 3 -->
+                    <div class="project-album">
+                        <div class="album-inner">
+                            <div class="album-front">
+                                <div class="album-cover" style="background: linear-gradient(45deg, #000, #222);">
+                                    <span class="album-title">Project Three</span>
+                                </div>
+                            </div>
+                            <div class="album-back">
+                                <h3>Project Three</h3>
+                                <p>실시간 협업을 위한 리듬 기반 할 일 관리 앱입니다.</p>
+                                <div class="project-tech">Firebase, Next.js</div>
+                                <div class="project-links">
+                                    <a href="#" target="_blank">GitHub</a>
+                                    <a href="#" target="_blank">Demo</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Request a Song</h2>
+                <p class="contact-desc">함께 멋진 화음을 만들어갈 파트너를 찾고 있습니다. 메시지를 남겨주세요.</p>
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="당신의 성함">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="연락받을 이메일">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message (Request Song)</label>
+                            <textarea id="message" rows="5" placeholder="전하고 싶은 메시지나 함께하고 싶은 프로젝트에 대해 적어주세요."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Harmony.</div>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://blog.naver.com" target="_blank">Blog</a>
+                <a href="mailto:example@email.com">Email</a>
+            </div>
+            <p class="copyright">&copy; 2026 Developer Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
